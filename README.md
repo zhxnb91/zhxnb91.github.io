@@ -1,5 +1,7 @@
 # 电波长城 · The Signal Wall
 
+> 在线地址：<https://zhxnb91.github.io/> （GitHub Pages，源码仓库 <https://github.com/zhxnb91/zhxnb91.github.io>；`main` 是源码，`gh-pages` 分支是构建出来的 `out/`）
+
 一个往下滚的红色通信史诗：一条电波从 1930 年龙冈的寒夜出发，穿过瑞金、雪山、延安、上海、开国大典、1987 年的“大哥大”，一直连到今天的 5G 与北斗——最后连成一道「光的长城」。
 
 ## 体验方式
