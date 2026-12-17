@@ -1,0 +1,7 @@
+node_modules
+.next
+out
+data/beacons.json
+data/scores.json
+*.tsbuildinfo
+next-env.d.ts
